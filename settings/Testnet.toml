@@ -1,0 +1,7 @@
+[network]
+name = "testnet"
+stacks_node_rpc_address = "https://api.testnet.hiro.so"
+deployment_fee_rate = 10
+
+[accounts.deployer]
+mnemonic = "minimum into guilt only rice polar fresh nature cattle route guide zebra drip wild ice weird honey initial evolve ritual bid humor dinner course"
